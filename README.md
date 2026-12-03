@@ -6,15 +6,15 @@
 * **Absen :** 33
 
 ## Deskripsi Aplikasi
-Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk mencatat data buku dan transaksi peminjaman di perpustakaan. Data buku disimpan menggunakan array (maksimal 15 buku) yang memuat judul, penulis, dan status buku (Tersedia atau Dipinjam).
+Aplikasi Perpustakaan Mini adalah program berbasis terminal untuk mengelola data buku dan transaksi peminjaman di perpustakaan. Data buku disimpan menggunakan array yang memuat kode buku, judul, penulis, tahun terbit, kategori (Fiksi / Non Fiksi), dan status buku (Tersedia atau Dipinjam).Aplikasi ini juga mencatat nama peminjam dan tanggal pinjam saat peminjaman, serta mengecek keterlambatan dan menampilkan sanksi / denda saat pengembalian.
 
 ## Fitur dan keterangan
-* **Tambah Data Buku :** Input judul dan penulis buku baru; status otomatis diatur menjadi Tersedia.
-* **Tampilkan Data Buku :** Melihat semua data buku yang tersimpan dalam array beserta statusnya.
-* **Ubah Data Buku :** Mengubah judul atau penulis berdasarkan nomor/judul buku tanpa mengubah status.
-* **Hapus Data Buku :** Menghapus data buku dari array (ditolak jika buku sedang Dipinjam).
-* **Peminjaman Buku :** Mengubah status buku dari Tersedia menjadi Dipinjam.
-* **Pengembalian Buku :** Mengubah status buku dari Dipinjam kembali menjadi Tersedia.
+* **Tambah Data Buku :** Input kode, judul, penulis, tahun terbit, dan kategori buku baru. Status otomatis diatur menjadi Tersedia, lalu data disimpan.
+* **Tampilkan Data Buku :** Melihat semua data buku yang tersimpan dalam array beserta statusnya, yaitu Tersedia atau Dipinjam.
+* **Ubah Data Buku :** Mengubah data buku berdasarkan kode buku. Data yang diubah adalah judul, penulis, tahun terbit, dan kategori, tanpa mengubah status buku.
+* **Hapus Data Buku :** Menghapus data buku dari array berdasarkan kode buku. Penghapusan ditolak jika buku sedang Dipinjam.
+* **Peminjaman Buku :** Input nama buku, nama peminjam, dan tanggal pinjam. Jika buku tidak ditemukan atau sedang dipinjam, peminjaman gagal. Jika buku tersedia, status diubah menjadi Dipinjam.
+* **Pengembalian Buku :** Input nama buku, nama peminjam, dan tanggal kembali. Cek terlambat, tampilkan denda, status kembali Tersedia.
 
 ## Mockup
 ### Menu Utama
