@@ -1,9 +1,9 @@
 ## Perpustakaan mini
 
 ## Identitas
-* **Nama Lengkap :**SITI MARIYAM 
+* **Nama Lengkap :** SITI MARIYAM 
 * **Kelas :** 10_PPLG
-* **Absen :**33
+* **Absen :** 33
 
 ## Deskripsi Aplikasi
 Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk mencatat data buku dan transaksi peminjaman di perpustakaan. Data buku disimpan menggunakan array (maksimal 15 buku) yang memuat judul, penulis, dan status buku (Tersedia atau Dipinjam).
@@ -29,6 +29,10 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk menc
 ![](UI-5.png)
 ### Pengembaliaan buku
 ![](UI-6.png)
+### 
+![](UI-7.png)
+###
+![](UI-8.png)
 
 ## USE CASE DIAGRAM
 ![](use-case.png)
