@@ -19,19 +19,19 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk menc
 ## Mockup
 ### Menu Utama
 ![](UI-PERPUS-MINI-1.png)
-### Tambah data buku
+### pilih menu buku
 ![](UI-2.png)
-### Ubah data buku
+### tambah data buku
 ![](UI-3.png)
-### Hapus data buku
+### data buku
 ![](UI-4.png)
-### Peminjaman buku
+### ubah data buku
 ![](UI-5.png)
-### Pengembaliaan buku
+### hapus data buku
 ![](UI-6.png)
-### 
+### peminjaman buku
 ![](UI-7.png)
-###
+### pengembalian buku
 ![](UI-8.png)
 
 ## USE CASE DIAGRAM
