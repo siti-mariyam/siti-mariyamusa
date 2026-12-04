@@ -37,5 +37,23 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal untuk mengelola data
 ## USE CASE DIAGRAM
 ![](useces.png)
 
-## Output
+## Output 1
 ![](output.png)
+## Output 2
+![](output-2.png)
+## Output 3
+![](output-3.png)
+## Output 4
+![](output-4.png)
+## Output 5
+![](output-5.png)
+## Output 6
+![](output-6.png)
+## Output 7
+![](output-7.png)
+## Output 8
+![](output-8.png)
+## Output 9
+![](output-9.png)
+## Output 10
+![](output-10.png)
