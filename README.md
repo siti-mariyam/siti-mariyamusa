@@ -39,5 +39,3 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal untuk mengelola data
 
 ## Output
 ![](output.png)
-##
-![](output-2.png)
